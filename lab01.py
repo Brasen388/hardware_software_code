@@ -1,6 +1,6 @@
 def main():
     print("Hello World!!")
-    print("Let's begin your coding journey")
+    print("Let's begin my coding journey")
 
 
 if __name__ == "__main__":
